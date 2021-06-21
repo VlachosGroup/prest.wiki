@@ -1,1 +1,0 @@
-The following page will contain instructions on how to use prest to generate reaction rules.
